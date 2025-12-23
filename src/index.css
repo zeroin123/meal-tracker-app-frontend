@@ -148,3 +148,9 @@ a {
 .shopping-list-button {
   background-color: #ADE25D;
 }
+
+.allrecipes-button {
+  background-color: #770d81;
+  display: block;
+  margin: 0 auto;
+}

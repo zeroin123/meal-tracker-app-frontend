@@ -15,7 +15,7 @@ export const IngredientsList = ({ ingredients, isLoading, onDelete}) => {
                         onDelete={onDelete}
                     />
                 ))}
-            <Link to='/add-ingredient'>
+            <Link to='/ingredients'>
                 <button className="space-before">+ Add Ingredient</button>
             </Link>
         </div>
